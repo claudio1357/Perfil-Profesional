@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Claudio Tejeda Gonzales — Desarrollador freelance especializado en páginas web, landing pages y tiendas online. Soluciones digitales que generan resultados." />
+  <meta name="keywords" content="desarrollador web freelance, páginas web, landing pages, tiendas online, HTML, CSS, JavaScript, Java" />
+  <meta name="author" content="Claudio Tejeda Gonzales" />
+  <title>Claudio Tejeda — Desarrollador Web Freelance</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ======================================================
+       NAVBAR
+  ====================================================== -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">CT<span>.</span></a>
+        <ul class="nav-links">
+          <li><a href="#about">Sobre mí</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#contact">Contacto</a></li>
+          <li><a href="#contact" class="nav-cta">Trabajemos juntos</a></li>
+        </ul>
+        <div class="nav-hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <nav class="nav-mobile" id="navMobile">
+    <a href="#about" class="mobile-link">Sobre mí</a>
+    <a href="#services" class="mobile-link">Servicios</a>
+    <a href="#contact" class="mobile-link">Contacto</a>
+    <a href="#contact" class="mobile-link" style="color:var(--accent)">Trabajemos juntos →</a>
+  </nav>
+
+  <!-- ======================================================
+       HERO
+  ====================================================== -->
+  <section id="hero">
+    <div class="grid-bg"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          Disponible para proyectos · 2025
+        </div>
+        <h1 class="hero-title">
+          Creo soluciones digitales<br>
+          que <span class="line-accent">generan resultados</span>
+        </h1>
+        <p class="hero-desc">
+          Soy Claudio Tejeda, desarrollador web freelance y estudiante de Ingeniería de Sistemas. Construyo experiencias digitales modernas, rápidas y optimizadas para el éxito de tu negocio.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">
+            <i class="fas fa-paper-plane"></i>
+            Iniciar proyecto
+          </a>
+          <a href="#services" class="btn-secondary">
+            Ver servicios <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">15<span>+</span></div>
+            <div class="hero-stat-label">Proyectos completados</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">100<span>%</span></div>
+            <div class="hero-stat-label">Clientes satisfechos</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">19<span></span></div>
+            <div class="hero-stat-label">Años de edad</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       ABOUT
+  ====================================================== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Visual card -->
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="about-avatar">CT</div>
+            <div class="about-card-name">Claudio Tejeda Gonzales</div>
+            <div class="about-card-role">Desarrollador Web Freelance · Ing. Sistemas</div>
+            <div class="about-card-divider"></div>
+            <div class="about-card-info">
+              <div class="about-card-info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Estudiante de Ing. Sistemas y Software</span>
+              </div>
+              <div class="about-card-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Disponible de forma remota</span>
+              </div>
+              <div class="about-card-info-item">
+                <i class="fas fa-clock"></i>
+                <span>Respuesta en menos de 24 horas</span>
+              </div>
+              <div class="about-card-info-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Entrega a tiempo garantizada</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-floating-badge badge-top">
+            <span class="badge-icon">✓</span>
+            <span>Código limpio y escalable</span>
+          </div>
+          <div class="about-floating-badge badge-bottom">
+            <i class="fas fa-bolt"></i>
+            <span>Proyectos entregados en 7–14 días</span>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text">
+          <div class="reveal">
+            <span class="section-tag">Sobre mí</span>
+          </div>
+          <h2 class="section-title reveal reveal-delay-1">
+            Joven desarrollador con<br><span>pasión por el código</span>
+          </h2>
+          <div class="reveal reveal-delay-2">
+            <p>
+              Con 19 años y en plena carrera de Ingeniería de Sistemas y Software, combino la curiosidad académica con la experiencia práctica para entregar proyectos web de alta calidad.
+            </p>
+            <p>
+              Me especializo en crear sitios web modernos, rápidos y enfocados en convertir visitantes en clientes. Cada línea de código la escribo pensando en el usuario final y en los objetivos del negocio.
+            </p>
+            <p>
+              Mi enfoque es simple: entender tu proyecto, diseñar una solución clara y ejecutarla con precisión. Sin rodeos, sin demoras.
+            </p>
+          </div>
+
+          <div class="skills-grid reveal reveal-delay-3">
+            <div class="skill-item"><i class="fab fa-html5"></i> HTML5</div>
+            <div class="skill-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+            <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+            <div class="skill-item"><i class="fas fa-database"></i> SQL</div>
+            <div class="skill-item"><i class="fab fa-java"></i> Java</div>
+            <div class="skill-item"><i class="fas fa-mobile-alt"></i> Responsive Design</div>
+            <div class="skill-item"><i class="fas fa-search"></i> SEO Básico</div>
+            <div class="skill-item"><i class="fas fa-code"></i> Git / GitHub</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SERVICES
+  ====================================================== -->
+  <section id="services">
+    <div class="container">
+      <div class="services-header">
+        <div class="reveal"><span class="section-tag">Servicios</span></div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Lo que puedo construir<br><span>para tu negocio</span>
+        </h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          Cada servicio está diseñado para resolver un problema real y generar un impacto tangible en tu presencia digital.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal">
+          <span class="service-num">01</span>
+          <div class="service-icon"><i class="fas fa-globe"></i></div>
+          <h3 class="service-title">Páginas Web</h3>
+          <p class="service-desc">
+            Sitios web corporativos y personales con diseño moderno, optimizados para SEO y con carga ultra-rápida.
+          </p>
+          <ul class="service-features">
+            <li>Diseño personalizado y único</li>
+            <li>Totalmente responsive</li>
+            <li>Optimización de velocidad</li>
+            <li>Panel de administración sencillo</li>
+          </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-num">02</span>
+          <div class="service-icon"><i class="fas fa-rocket"></i></div>
+          <h3 class="service-title">Landing Pages</h3>
+          <p class="service-desc">
+            Páginas de aterrizaje de alta conversión para campañas digitales, productos y servicios.
+          </p>
+          <ul class="service-features">
+            <li>Enfocadas en conversión</li>
+            <li>A/B testing ready</li>
+            <li>Formularios integrados</li>
+            <li>Entrega en 3–5 días</li>
+          </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card reveal reveal-delay-2">
+          <span class="service-num">03</span>
+          <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+          <h3 class="service-title">Tiendas Online</h3>
+          <p class="service-desc">
+            E-commerce completos con catálogo de productos, carrito de compras y pasarela de pagos integrada.
+          </p>
+          <ul class="service-features">
+            <li>Catálogo administrable</li>
+            <li>Pasarela de pagos segura</li>
+            <li>Gestión de inventario</li>
+            <li>Optimización para móvil</li>
+          </ul>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card reveal reveal-delay-3">
+          <span class="service-num">04</span>
+          <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+          <h3 class="service-title">Optimización Web</h3>
+          <p class="service-desc">
+            Mejoro la velocidad, el SEO y la experiencia de usuario de tu sitio web existente para mejores resultados.
+          </p>
+          <ul class="service-features">
+            <li>Auditoría completa de rendimiento</li>
+            <li>Optimización de imágenes y código</li>
+            <li>Mejora de posicionamiento SEO</li>
+            <li>Reporte detallado de mejoras</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       PROCESS STRIP / CTA
+  ====================================================== -->
+  <section id="process">
+    <div class="container">
+      <div class="process-strip reveal">
+        <div class="process-strip-orb"></div>
+        <div class="process-text">
+          <h2>¿Listo para llevar tu negocio<br><span>al siguiente nivel?</span></h2>
+          <p>Cuéntame tu idea hoy y en menos de 24 horas tendrás una propuesta personalizada sin compromiso.</p>
+        </div>
+        <div class="process-actions">
+          <a href="#contact" class="btn-primary">
+            <i class="fas fa-comments"></i>
+            Hablemos
+          </a>
+          <a href="https://wa.me/51999999999?text=Hola%20Claudio,%20me%20interesa%20tu%20servicio" target="_blank" class="btn-secondary" style="border-color:rgba(37,211,102,0.3); color:#4ade80;">
+            <i class="fab fa-whatsapp"></i>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       CONTACT
+  ====================================================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div>
+          <div class="reveal"><span class="section-tag">Contacto</span></div>
+          <h2 class="reveal reveal-delay-1">Iniciemos tu<br><span>proyecto hoy</span></h2>
+          <p class="reveal reveal-delay-2">
+            Cuéntame sobre tu proyecto y juntos encontraremos la mejor solución digital para tus objetivos.
+          </p>
+          <div class="contact-methods reveal reveal-delay-3">
+            <a href="https://wa.me/51999999999" target="_blank" class="contact-method">
+              <div class="contact-method-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <div class="contact-method-label">WhatsApp</div>
+                <div class="contact-method-value">+51 999 999 999</div>
+              </div>
+            </a>
+            <a href="mailto:claudio.tejeda@email.com" class="contact-method">
+              <div class="contact-method-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-method-label">Email</div>
+                <div class="contact-method-value">claudio.tejeda@email.com</div>
+              </div>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="contact-method">
+              <div class="contact-method-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <div class="contact-method-label">LinkedIn</div>
+                <div class="contact-method-value">Claudio Tejeda Gonzales</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form reveal reveal-delay-2">
+          <div id="formContent">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nombre</label>
+                <input type="text" id="fname" placeholder="Tu nombre" />
+              </div>
+              <div class="form-group">
+                <label>Correo electrónico</label>
+                <input type="email" id="femail" placeholder="tu@correo.com" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Servicio de interés</label>
+              <select id="fservice">
+                <option value="" disabled selected>Selecciona un servicio</option>
+                <option>Página web corporativa</option>
+                <option>Landing page</option>
+                <option>Tienda online</option>
+                <option>Optimización web</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Mensaje</label>
+              <textarea id="fmessage" placeholder="Cuéntame sobre tu proyecto, objetivo, presupuesto y tiempo estimado..."></textarea>
+            </div>
+            <button class="btn-submit" id="submitBtn" type="button">
+              <i class="fas fa-paper-plane"></i>
+              Enviar mensaje
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>¡Mensaje enviado!</h3>
+            <p>Gracias por escribirme. Te responderé en menos de 24 horas con una propuesta personalizada.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Claudio Tejeda<span>.</span></div>
+          <p class="footer-brand-desc">
+            Desarrollador web freelance especializado en crear soluciones digitales modernas que impulsan el crecimiento de negocios.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" class="footer-social" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="footer-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://instagram.com" target="_blank" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/51999999999" target="_blank" class="footer-social" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://twitter.com" target="_blank" class="footer-social" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Navegación</p>
+          <ul class="footer-links">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#about">Sobre mí</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#contact">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Servicios</p>
+          <ul class="footer-links">
+            <li><a href="#services">Páginas web</a></li>
+            <li><a href="#services">Landing pages</a></li>
+            <li><a href="#services">Tiendas online</a></li>
+            <li><a href="#services">Optimización web</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          © 2025 <span>Claudio Tejeda Gonzales</span>. Todos los derechos reservados.
+        </p>
+        <p class="footer-made">
+          Diseñado y desarrollado con <i class="fas fa-heart"></i> por Claudio
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <div class="fab">
+    <span class="fab-tooltip">¡Escríbeme por WhatsApp!</span>
+    <a href="https://wa.me/51999999999?text=Hola%20Claudio,%20me%20interesa%20tu%20servicio" target="_blank" class="fab-main" aria-label="Contactar por WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">
+    <i class="fas fa-sun" id="themeIcon"></i>
+  </div>
+
+  <!-- ======================================================
+       JAVASCRIPT
+  ====================================================== -->
+  <script src="scripts.js"></script>
+</body>
+</html>
